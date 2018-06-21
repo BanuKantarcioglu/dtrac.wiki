@@ -38,3 +38,5 @@ It is build for two reasons
 * Currently there are two reports.
 * Over Due reports show the personnel and the documents over dued as of the date report taken.
 * Due reports show the personnel and the documents that will be over due in a month as of the date report taken.
+# Project Status
+Prepared a prototype application with the existing knowledge of the requirements and waiting for customer feedback.
